@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+catboost_info/
+.ipynb_checkpoints/
+.work/
+*.aether
+.venv/
+venv/
+.DS_Store
+Thumbs.db
